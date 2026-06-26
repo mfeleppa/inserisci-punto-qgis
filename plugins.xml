@@ -1,0 +1,10 @@
+<?xml version = "1.0"?>
+<plugins>
+  <pyqgis_plugin name="Inseritore Punti Rapido" version="1.0">
+    <description>Crea un layer e inserisce punti con un click del mouse chiedendo il nome.</description>
+    <version>1.0</version>
+    <qgis_minimum_version>3.0</qgis_minimum_version>
+    <author_name>M. Feleppa</author_name>
+    <download_url>https://github.com</download_url>
+  </pyqgis_plugin>
+</plugins>
