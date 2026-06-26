@@ -1,0 +1,8 @@
+[general]
+name=Inseritore Punti Rapido
+qgisMinimumVersion=3.0
+description=Crea un layer e inserisce punti con un click del mouse chiedendo il nome.
+version=1.0
+author=massimo feleppa
+email=mfeleppa@gmail.com
+repository=https://github.com
